@@ -1,6 +1,6 @@
 {
   "name": "mq-bridge-faucet",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "faucet-stream connectors as an mq-bridge endpoint, shipped as a native plugin",
   "license": "MIT OR Apache-2.0",
   "main": "index.js",
@@ -47,6 +47,6 @@
     "mq-bridge": ">=0.4.18"
   },
   "devDependencies": {
-    "mq-bridge": "0.4.18"
+    "mq-bridge": "2.0.0"
   }
 }
